@@ -1,0 +1,86 @@
+/* Systemschriften: es werden keine Schriften von fremden Servern geladen. */
+:root{--tief:#0f2c52;--text:#14233a;--hell:#e2f0f9;--akzent:#1763a6;--linie:#c3d9e8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--text);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+h1,h2,h3{line-height:1.1;margin:0;color:var(--tief);text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,80px);letter-spacing:-.025em}
+h2{font-size:clamp(29px,3.6vw,44px);letter-spacing:-.015em;margin-bottom:32px}
+h3{font-size:21px}
+p{margin:10px 0 0;max-width:65ch}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--akzent);outline-offset:3px}
+.kopf,section,footer{padding-inline:max(20px,calc((100% - 1160px)/2))}
+.kopf{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:0 32px;align-items:center;justify-content:space-between;padding-block:12px;background:#fff}
+.marke{font-weight:700;font-size:19px;color:var(--tief);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:16px}
+nav a{padding:10px 0;text-decoration:none}
+nav a:hover{color:var(--akzent);text-decoration:underline}
+section{padding-block:clamp(56px,7vw,100px)}
+.start{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(#fff 35%,#cfe5f4);display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(36px,5vw,72px);padding-bottom:clamp(250px,27vw,380px)}
+.wasser{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:clamp(270px,31vw,460px)}
+.start .titel{font-size:clamp(22px,2.7vw,34px);line-height:1.25;font-weight:600;color:var(--tief);margin-top:14px}
+.start .zert{font-size:clamp(17px,1.6vw,20px);color:var(--akzent);font-weight:600;margin-top:8px}
+.start p{font-size:19px;margin-top:22px;max-width:48ch}
+.aktion{display:flex;flex-wrap:wrap;gap:12px}
+figure{margin:0;justify-self:center;text-align:center}
+figure img{display:block;width:clamp(210px,27vw,340px);height:auto;border-radius:50%;border:8px solid #fff;box-shadow:0 18px 50px rgba(15,44,82,.28)}
+figcaption{display:inline-block;margin-top:16px;padding:4px 20px;border-radius:99px;background:#fff;color:var(--akzent);font:italic 22px/1.5 Garamond,"Palatino Linotype",Palatino,Georgia,serif}
+.knopf{display:inline-block;padding:13px 26px;border-radius:99px;background:var(--tief);color:#fff;font-size:17px;font-weight:600;text-decoration:none}
+.knopf:hover{background:var(--akzent)}
+.knopf.zwei{background:#fff;color:var(--tief);box-shadow:inset 0 0 0 2px var(--tief)}
+.knopf.zwei:hover{background:var(--hell)}
+.liste{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.liste article{background:var(--hell);border-radius:18px;padding:28px 30px 30px}
+.hell{background:var(--hell)}
+.hell .liste article{background:#fff}
+ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+ol li{counter-increment:s}
+ol li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;margin-bottom:16px;border-radius:50%;background:var(--akzent);color:#fff;font-weight:700}
+.dunkel{background:var(--tief);color:#fff}
+.dunkel h2{color:#fff}
+.profil{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px}
+.profil p{margin:0}
+.profil ul{margin:0;padding-left:20px}
+.profil li{margin-bottom:10px}
+.mail{font-size:clamp(19px,3.4vw,34px);font-weight:600;color:var(--akzent);overflow-wrap:anywhere}
+.recht h1{font-size:clamp(28px,5vw,40px);margin-bottom:20px}
+.recht h2{font-size:22px;margin:32px 0 0}
+mark{background:#ffe08a;padding:0 4px}
+footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:24px;border-top:1px solid var(--linie);font-size:15px}
+footer a{margin-right:18px;display:inline-block;padding:6px 0}
+@media(max-width:820px){.start,.profil{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr}figure{justify-self:start}}
+@media(max-width:560px){.liste,ol{grid-template-columns:1fr}nav{gap:0 10px;font-size:14px}figure{justify-self:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+button.knopf{border:0;font-family:inherit;cursor:pointer}
+.nachweis{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,6vw,90px);align-items:center}
+.nachweis>a{justify-self:center;text-align:center;font-size:15px;color:var(--akzent)}
+.zertifikat{display:block;width:100%;max-width:360px;height:auto;margin-bottom:14px;border-radius:14px;box-shadow:0 20px 55px rgba(15,44,82,.28)}
+dl{margin:28px 0 0}
+dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--linie)}
+dd{margin:0;font-weight:600;color:var(--tief)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+fieldset{margin:22px 0 24px;padding:6px 18px 20px;border:0;border-radius:14px;background:var(--hell)}
+legend{float:left;width:100%;padding-top:10px;font-weight:700;color:var(--tief)}
+legend+*{clear:both}
+.klein{font-size:14px}
+form .klein{margin-bottom:14px}
+@media(max-width:480px){.paar{grid-template-columns:1fr}}
+@media(max-width:820px){.nachweis{grid-template-columns:1fr}}
+@media(max-width:480px){dl div{grid-template-columns:120px 1fr}}
+.kontakt{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(28px,5vw,72px);align-items:start}
+.direkt{font-size:19px;font-weight:600;line-height:1.9;color:var(--akzent);overflow-wrap:anywhere;margin:22px 0}
+form{background:#fff;border-radius:22px;padding:clamp(20px,3.5vw,38px);box-shadow:0 18px 50px rgba(15,44,82,.12)}
+form label{display:block;margin:14px 0 5px;font-size:15px;font-weight:600}
+form input,form select,form textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #7f9bb3;border-radius:10px;background:#fff;color:inherit;font:inherit;font-size:16px}
+form :is(input,select,textarea,button):focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+.drei{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:0 14px}
+.falle{position:absolute;left:-9999px}
+.knopf:disabled{opacity:.6;cursor:wait}
+#f-status:empty{display:none}
+#f-status{padding:12px 16px;border-radius:10px;font-weight:600}
+#f-status.gut{background:#dff3e6;color:#14532d}
+#f-status.fehler{background:#fde5e1;color:#8a1f11}
+@media(max-width:820px){.kontakt{grid-template-columns:1fr}}
+@media(max-width:560px){.drei{grid-template-columns:1fr}}
