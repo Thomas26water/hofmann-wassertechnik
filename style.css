@@ -84,3 +84,5 @@ form :is(input,select,textarea,button):focus-visible{outline:3px solid var(--akz
 #f-status.fehler{background:#fde5e1;color:#8a1f11}
 @media(max-width:820px){.kontakt{grid-template-columns:1fr}}
 @media(max-width:560px){.drei{grid-template-columns:1fr}}
+.linkedin{display:inline-flex;align-items:center;gap:10px;margin-top:14px;min-height:46px;padding:0 22px;border-radius:999px;background:#0a66c2;color:#fff;font-weight:600;text-decoration:none}
+.linkedin:hover{background:#084f97}
